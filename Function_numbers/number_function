@@ -1,0 +1,15 @@
+# from Function_numbers.number import *
+# print('Even number :')
+# even(1,5)
+# #
+# print('prime number :')
+# prime(1,5)
+# #
+# print('perfect number :')
+# perfect(1,10)
+# #
+# print('armstrong number :')
+# armstrong(100,200)
+# #
+# print('odd number :')
+# odd(1,5)

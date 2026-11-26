@@ -1,0 +1,7 @@
+india: 21
+uk: 37
+us: 78
+china: 56
+africa: 90
+australia: 104
+ireland: 77
